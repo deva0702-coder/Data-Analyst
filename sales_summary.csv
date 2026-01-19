@@ -1,0 +1,12 @@
+Category,Region,total_sales,avg_profit,orders_count
+Technology,West,4950.5,135.0,5
+Furniture,South,1720.0,102.5,2
+Technology,East,1350.0,200.0,1
+Furniture,East,970.0,-15.0,2
+Furniture,Central,610.0,15.0,1
+Office Supplies,East,490.0,25.67,3
+Technology,Central,470.0,52.5,2
+Technology,South,260.0,32.0,1
+Office Supplies,Central,175.0,28.0,1
+Office Supplies,South,75.25,10.5,1
+Office Supplies,West,60.0,8.0,1
